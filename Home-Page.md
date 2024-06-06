@@ -1,8 +1,8 @@
 # Home Page
 
 ## Table of Contents
-- [Features](Features)
-- [Usage](Usage)
+- [Features](#features)
+- [Usage](#usage)
 
 ## Features
 
