@@ -3,10 +3,10 @@
 Welcome to the One and Done My Journal project wiki! This project is a web-based journal and task management application. Here you will find all the necessary documentation to understand, set up, and contribute to this project.
 
 ## Table of Contents
-- [Features](Features)
-- [Getting Started](Getting_Started)
-- [Development](Development)
-- [Contributing](Contributing)
+- [Features](#features)
+- [Getting Started](#getting-started)
+- [Development](#development)
+- [Contributing](#contributing)
 
 ## Features
 - **Create and manage notes**
