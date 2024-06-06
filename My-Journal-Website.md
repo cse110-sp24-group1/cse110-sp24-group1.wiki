@@ -4,7 +4,7 @@ Welcome to the One and Done My Journal project wiki! This project is a web-based
 
 ## Table of Contents
 - [Features](Features)
-- [Getting Started](Getting Started)
+- [Getting Started](Getting_Started)
 - [Development](Development)
 - [Contributing](Contributing)
 
