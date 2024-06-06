@@ -3,7 +3,6 @@
 ## Table of Contents
 - [Features](Features)
 - [Usage](Usage)
-- [Development](Development)
 
 ## Features
 
@@ -50,58 +49,4 @@
 ### Deleting a Note or Folder
 1. Click the "×" button on a note or folder to open the confirmation modal.
 2. Confirm the deletion by clicking "Yes".
-
-## Development
-
-### Project Structure
-
-src/
-│
-├── assets/icons
-│
-│
-├── scripts/
-│   ├── data-storage.js
-│   ├── global.js
-│   └── home.js
-│
-├── styles/
-│   ├── global.css
-│   └── home.css
-│
-├── index.html
-└── tasks.html
-
-### Scripts
-- **data-storage.js:** Handles data storage and retrieval.
-- **global.js:** Manages global settings like theme toggling.
-- **home.js:** Main script for managing notes and folders.
-
-### CSS
-- **global.css:** Styles for global elements such as the navigation bar.
-- **home.css:** Styles specific to the home page elements.
-
-### HTML
-- **index.html:** The main page for the journal.
-- **tasks.html:** The page for task management.
-
-### Dependencies
-- **SimpleMDE:** Markdown editor used for note creation and editing.
-- **Highlight.js:** Syntax highlighting for code snippets within notes.
-
-### Running Tests
-To run tests, 
-1. Clone the GitHub repository locally: 
-```sh
-git clone https://github.com/cse110-sp24-group1/cse110-sp24-group1.git
-2. Start the live server: Ensure the live server is running and the application is accessible.
-3. Run the tests: Execute the test suite using Jest.
-```sh
-npm test -- notes.test.js
-```sh
-npm test -- folders.test.js
-
-
-
-
 
