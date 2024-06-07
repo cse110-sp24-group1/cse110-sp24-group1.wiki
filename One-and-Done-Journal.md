@@ -80,54 +80,6 @@ src/
 ### Dependencies
 - **SimpleMDE:** Markdown editor used for note creation and editing.
 
-### CI/CD Pipeline
-
-Our project uses GitHub Actions for Continuous Integration and Deployment. The pipeline includes:
-
-#### JSDoc
-
-- We used JSDoc Actions to generate our [project documentation](https://cse110-sp24-group1.github.io/cse110-sp24-group1/docs/index.html) from JavaScript Comments. This ensures our documentation is always up to date with the codebase.
-
-#### Superlinter
-
-- We use Superlinter to ensure code quality and adherence to best practices. Superlinter runs a variety of linters (ESLint for JavaScript, stylelint for CSS, etc.) on our codebase to enforce consistent styling and catch potential errors early in the development process.
-
-#### Jest and Puppeteer
-
-- **Jest:** We use Jest for unit testing our JavaScript code. Jest tests are run automatically on every push to the repository, ensuring that all new code is properly tested and existing functionality is not broken.
-- **Puppeteer:** For end-to-end testing, we use Puppeteer, a Node library that provides a high-level API to control Chrome or Chromium. This allows us to simulate user interactions with the application and verify that the UI behaves as expected.
-
-To run tests locally, 
-1. Clone the GitHub repository locally: 
-   ```sh
-   git clone https://github.com/cse110-sp24-group1/cse110-sp24-group1.git
-2. Start the live server: Ensure the live server is running and the application is accessible.
-3. Run the tests: Execute the test suite using Jest.
-   ```sh
-   npm test -- notes.test.js
-   npm test -- folders.test.js
-   npm test -- tasks.test.js
-   ```
-
-#### Workflow
-
-Our GitHub Actions workflow is defined in a YAML file located in the `.github/workflows` directory of the repository. Here's an overview of the workflow steps:
-
-1. Triggering Events: 
-   - The workflow is triggered on `push` and `pull_request` events for the `main` branch.
-2. Job Definitions:
-   - Build and Test: FIXXX THIS !!!
-      - **Setup Node:** Uses the actions/setup-node action to set up the Node.js environment.
-      - **Install Dependencies:** Runs npm install to install project dependencies.
-      - **Linting:** Runs `npx stylelint ***.css` to execute Superlinter.
-      - **Unit Tests:** Runs `npm test` to execute Jest unit tests.
-      - **End-to-End Tests:** Runs `npm run test:e2e` to execute Puppeteer tests.
-3. Documentation:
-   - **Generate Docs:** Runs `npm run docs` to generate JSDoc documentation.
-4. Continuous Deployment:
-   - **Build:** Builds the project for production.
-   - **Deploy:** Deploys the build to GitHub Pages using the peaceiris/actions-gh-pages action.
-
 ## Contributing
 
 We welcome contributions to the My Journal project! Please follow these guidelines to contribute.
