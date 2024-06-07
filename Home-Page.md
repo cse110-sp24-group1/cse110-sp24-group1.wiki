@@ -25,7 +25,16 @@
 ### Creating a Note
 1. Click the "New Note" button on the top right.
 2. Enter a title and content for your note.
-3. Click "Create" to save the note.
+3. Select a label to assign the note for organization:
+* Light blue- Default
+* Red- Code snippets
+* Pink- Stand-up notes
+* Magenta- Bug reports
+* Purple- Learning notes
+* Blue- Newsletters
+* Green- Performance metrics
+* Orange- Feature ideas
+4. Click "Create" to save the note.
 
 ### Creating a Folder
 1. Click the "New Folder" button on the top right.
