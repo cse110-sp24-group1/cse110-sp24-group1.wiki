@@ -65,4 +65,14 @@ The task management functions handle creating, reading, updating, and deleting t
 Local storage is unsecure, do not store sensitive information in the journal or tasks.
 
 ## Testing
-For testing information, see [Jest and Puppeteer](https://github.com/cse110-sp24-group1/cse110-sp24-group1/wiki/One-and-Done-Journal#jest-and-puppeteer)
+To run tests locally, 
+1. Clone the GitHub repository locally: 
+   ```sh
+   git clone https://github.com/cse110-sp24-group1/cse110-sp24-group1.git
+2. Start the live server: Ensure the live server is running and the application is accessible.
+3. Run the tests: Execute the test suite using Jest.
+   ```sh
+   npm test -- notes.test.js
+   npm test -- folders.test.js
+   npm test -- tasks.test.js
+   ```
