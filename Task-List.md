@@ -1,9 +1,5 @@
 # Task List
 
-## Table of Contents
-- [Features](#features)
-- [Usage](#usage)
-
 ## Features
 
 ### Task Management
