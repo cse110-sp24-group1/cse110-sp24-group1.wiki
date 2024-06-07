@@ -50,3 +50,18 @@
 1. Click the "×" button on a note or folder to open the confirmation modal.
 2. Confirm the deletion by clicking "Yes".
 
+### Markdown Editor
+- We used [SimpleMDE's API](https://simplemde.com/) to implement a markdown editor which includes a tool bar and keyboard shortcuts.
+  - **Bold**: `Cmd-B`
+  - **Italic**: `Cmd-I`
+  - **Link**: `Cmd-K`
+  - **Preview**: `Cmd-P`
+  - **Unordered List**: `Cmd-L`
+  - **Code Block**: `Cmd-Alt-C`
+  - **Image**: `Cmd-Alt-I`
+  - **Ordered List**: `Cmd-Alt-L`
+  - **Heading Bigger**: `Shift-Cmd-H`
+  - **Heading Smaller**: `Cmd-H`
+  - **Side By Side**: `F9`
+  - **Full Screen**: `F11`
+
