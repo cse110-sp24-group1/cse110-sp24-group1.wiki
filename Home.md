@@ -1,4 +1,4 @@
-# My Journal
+# One and Done Journal
 
 Welcome to the One and Done My Journal project wiki! This project is a web-based journal and task management application. Here you will find all the necessary documentation to understand, set up, and contribute to this project.
 
