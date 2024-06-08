@@ -34,7 +34,7 @@
 
 ### Editing a Task
 1. Click the ✏️ button on an existing task to open the edit modal.
-2. Make your changes to the task description, due date, label, and label color.
+2. Make your changes to the task name, task description, due date, and label.
 3. Click "Save" to update the task.
 
 ### Deleting a Task
