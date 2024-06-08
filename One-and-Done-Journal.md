@@ -69,7 +69,7 @@ src/
 ### HTML
 - **index.html:** The main page for the journal.
 - **tasks.html:** The page for task management.
-- **test-until-pages.html:** IDK WHAT THIS IS FOR??
+- **test-until-pages.html:** The page serves as a testing ground to ensure that the data storage functions are accessible and work as intended within the application.
 
 ### Tests
 - **data-schema.test.js:** Tests for data schema validation.
