@@ -8,6 +8,12 @@ Welcome to the One and Done My Journal project wiki! This project is a web-based
 - [Development](#development)
 - [Contributing](#contributing)
 
+## Learn More
+- [Journal Page](https://github.com/cse110-sp24-group1/cse110-sp24-group1/wiki/Journal-Page)
+- [Task List](https://github.com/cse110-sp24-group1/cse110-sp24-group1/wiki/Task-List)
+- [Data Storage](https://github.com/cse110-sp24-group1/cse110-sp24-group1/wiki/Data-Storage)
+- [CI/CD Pipeline](https://github.com/cse110-sp24-group1/cse110-sp24-group1/wiki/CI-CD-Pipeline)
+
 ## Features
 - **Create and manage notes**
 - **Organize notes into folders**
