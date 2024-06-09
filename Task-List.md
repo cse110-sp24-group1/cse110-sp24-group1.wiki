@@ -50,10 +50,6 @@
 1. Check the box next to the task name to mark it as completed.
 2. The task will be greyed out, and a confetti animation will play.
 
-### Creating a New Label
-1. In the task modal, select "Create New" from the label dropdown.
-2. Enter the new label name in the "New Label" input field.
-3. The new label will be added to the task and available for future tasks.
 
 ### Loading Tasks
 - Tasks are automatically loaded from local storage when the page is opened.
